@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-10-20T14:21:23.400Z",
+	"generatedAt": "2026-11-30T14:42:24.852Z",
 	"rooms": [
 		{
 			"id": "18849.4",
@@ -1659,8 +1659,8 @@
 			"floor": "4",
 			"roomNumber": "4205",
 			"mapsId": "80d3c5a0-7c22-11f0-99c3-1d08e225032d",
-			"lat": 57.69099,
-			"lng": 11.97716,
+			"lat": 57.69105103775907,
+			"lng": 11.977402288013245,
 			"seats": 60,
 			"equipment": [
 				"Data-projektor",
@@ -1683,8 +1683,8 @@
 			"floor": "4",
 			"roomNumber": "saknas",
 			"mapsId": "80d3c5a0-7c22-11f0-99c3-1d08e225032d",
-			"lat": 57.69099,
-			"lng": 11.97716,
+			"lat": 57.69105103775907,
+			"lng": 11.977402288013245,
 			"seats": 60,
 			"equipment": [
 				"Data-projektor",
@@ -2391,7 +2391,7 @@
 			"id": "929.4",
 			"name": "Palmstedtsalen",
 			"type": "Hörsal",
-			"building": "Chalmers Kårhus",
+			"building": "Chalmers Entré",
 			"floor": "E",
 			"roomNumber": "0",
 			"mapsId": "edba3317-0ec6-4151-b793-b6a45d3a239a",
@@ -2948,7 +2948,7 @@
 			"lat": 57.687183,
 			"lng": 11.976904,
 			"seats": 56,
-			"equipment": ["Data-projektor", "Ljudanläggning"],
+			"equipment": ["Data-projektor", "Krittavlor hissbara", "Ljudanläggning"],
 			"dropIn": false,
 			"buildingId": "90d03054-7de3-41e6-8e70-2671b63f8084",
 			"entranceLat": 57.687468,
